@@ -51,12 +51,12 @@ Gives the window focus.
 
 ## Window getters
 
-   window:getx() returns x position
-   window:gety() returns y position
-   window:getw() returns width
-   window:geth() returns height
-   window:mapped() returns true if window is mapped
-   window:hasfocus() returns true if window is focused
+    window:getx() returns x position
+    window:gety() returns y position
+    window:getw() returns width
+    window:geth() returns height
+    window:mapped() returns true if window is mapped
+    window:hasfocus() returns true if window is focused
 
 ***
 # Callbacks
