@@ -1,12 +1,59 @@
-## Client list
+# Client list
 The list `kass.clients` contains all clients (windows) that exist.
 It is automatically managed by the C backend. The list is indexed using the window id.
 The clients have data about a window like x and y, these values are just data, they aren't linked to the actual physical window (yet).
 
-## Callbacks
+***
+
+# Window userdata
+The windows are represented by a userdata type.
+
+## Window methods
+
+### window.move
+    window:move(x, y)
+    args: 
+    x(int) position in horizontal direction 
+    y(int) position in vertical direction 
+
+Sets the absolute position of the window. 
+
+### window.move_relative
+    window:move_relative(x, y)
+    args: 
+    x(int) move amount in horizontal direction 
+    y(int) move amount in vertical direction 
+
+Sets the position relative to the current position. 
+
+### window.resize
+    window:resize(w, h)
+    args:
+    w(int) window width
+    h(int) window height
+
+Sets the windows width and height.
+
+### window.show
+    window:show()
+
+Shows the window.
+
+### window.hide
+    window:hide()
+
+Hides the window.
+
+### window.focus
+    window:focus()
+
+Gives the window focus. 
+
+***
+# Callbacks
 ### kass.new_window
     kass.new_window(window)
-    args: window = {id, x, y, w, h, mapped} 
+    args: window(userdata) created window. 
 
 Called when a new window is created.
 ***
