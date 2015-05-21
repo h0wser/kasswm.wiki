@@ -47,7 +47,17 @@ Hides the window.
 ### window.focus
     window:focus()
 
-Gives the window focus. 
+Gives the window focus.
+
+### window.raise
+    window:raise()
+
+Moves the window to the top of the window stack (show the whole window)
+
+### window.lower
+    window:lower()
+
+Moves the window to the bottom of the window stack
 
 ## Window getters
 
