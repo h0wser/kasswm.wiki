@@ -1,7 +1,6 @@
 # Client list
 The list `kass.clients` contains all clients (windows) that exist.
 It is automatically managed by the C backend. The list is indexed using the window id.
-The clients have data about a window like x and y, these values are just data, they aren't linked to the actual physical window (yet).
 
 ***
 
@@ -59,7 +58,7 @@ Moves the window to the top of the window stack (show the whole window)
 
 Moves the window to the bottom of the window stack
 
-## Window getters
+## Window getcalledters
 
     window:getx() returns x position
     window:gety() returns y position
@@ -81,3 +80,17 @@ Called when a new window is created.
 
 Called once when the wm starts, used for initialization.
 ***
+
+# Input
+## Binding keys
+### kass.key.bind
+    kass.key.bind(key, modifiers, callback)
+    args: key(string), the key to bind
+          modifiers(table of strings), modifiers for the binding
+          callback(function), will be called when the key + modifiers is pressed
+
+### Example
+    kass.key.bind("a", {"ctrl", "mod4"} function()
+        print("a was pressed with ctrl and super")
+    end
+
