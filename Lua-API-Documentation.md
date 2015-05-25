@@ -58,7 +58,7 @@ Moves the window to the top of the window stack (show the whole window)
 
 Moves the window to the bottom of the window stack
 
-## Window getcalledters
+## Window getters
 
     window:getx() returns x position
     window:gety() returns y position
